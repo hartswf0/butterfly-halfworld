@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>WYGWYL Map</title>
+<meta name="description" content="Every WYGWYL experiment in one place, grouped and labelled, with a poem-by-poem status of what each has received.">
+<style>
+/* Layout: a single reading column; a status grid per poem first (what each poem has), then every experiment by group. Same ink, gold and panel as the world pages. */
+:root{--ink:#f3ead2;--dim:#a99f86;--gold:#ffd23f;--pink:#ff3d6e;--ok:#8fd694;--panel:#121820;--edge:rgba(243,234,210,.14);--bg:#0a0d12;
+  --serif:"Iowan Old Style",Palatino,"Palatino Linotype",Georgia,serif;--mono:"SF Mono",Menlo,Consolas,monospace;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--serif)}
+main{max-width:1120px;margin:0 auto;padding-block:28px 80px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:44px}
+a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+header{display:grid;gap:10px;max-width:70ch}
+.back{font:12px var(--mono);letter-spacing:.08em;color:var(--dim)}
+h1{margin:0;font-size:clamp(28px,4vw,40px);line-height:1.1;letter-spacing:.01em;text-wrap:balance}
+h2{margin:0;font-size:22px;text-wrap:balance}
+.lede{margin:0;color:var(--dim)}
+.label{font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+section{display:grid;gap:14px}
+.about{margin:0;color:var(--dim);max-width:72ch}
+.wrap{overflow-x:auto;border:1px solid var(--edge);border-radius:6px}
+table{border-collapse:collapse;width:100%;min-width:860px;font-size:14px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--edge);text-align:left;vertical-align:top}
+th{font:600 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--dim);background:var(--panel);position:sticky;top:0}
+td.n{font:500 13px var(--mono);color:var(--gold);font-variant-numeric:tabular-nums;white-space:nowrap}
+td .s{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;vertical-align:1px}
+.full{background:var(--ok)}.part{background:var(--gold)}.walk{background:#e09a4a}.none{background:transparent;box-shadow:inset 0 0 0 1.5px var(--pink)}
+.muted{color:var(--dim)}
+.items{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:2px 24px}
+.items li{padding:7px 0;border-bottom:1px solid var(--edge);display:grid;gap:2px;min-width:0}
+.items .path{font:12px var(--mono);color:var(--dim);overflow-wrap:anywhere}
+.items .more{font:12px var(--mono);color:var(--dim)}.items .more a{color:var(--dim)}
+.next{margin:0;padding-left:20px;display:grid;gap:8px;max-width:80ch}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font:12px var(--mono);color:var(--dim)}
+.legend span{display:inline-flex;align-items:center}
+</style>
+<main>
+<header>
+  <a class="back" href="index.html">← WYGWYL · fourteen halfworlds</a>
+  <h1>WYGWYL Map</h1>
+  <p class="lede" id="note">Every experiment in one place.</p>
+  <span class="label" id="updated"></span>
+</header>
+<section aria-labelledby="g-h">
+  <h2 id="g-h">Poem by poem</h2>
+  <p class="about">What each of the fourteen poems has received so far. "Reading" means the filmed performance: the percentage is the share of its frames in which his figure is tracked and cut out.</p>
+  <div class="legend" id="legend"></div>
+  <div class="wrap"><table id="grid"><thead></thead><tbody></tbody></table></div>
+</section>
+<div id="groups" style="display:grid;gap:44px"></div>
+<section aria-labelledby="n-h">
+  <h2 id="n-h">Not done yet</h2>
+  <ol class="next" id="next"></ol>
+</section>
+</main>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const dot=v=>{const k=/^full/.test(v)?'full':/^part/.test(v)?'part':/^walk/.test(v)?'walk':/^none$/.test(v)?'none':null;return k?`<span class="s ${k}"></span>`:''};
+fetch('map.json').then(r=>{if(!r.ok)throw new Error('map.json '+r.status);return r.json()}).then(m=>{
+  document.getElementById('note').textContent=m.note;document.getElementById('updated').textContent='Updated '+m.updated;
+  const G=m.grid;document.getElementById('legend').innerHTML=Object.entries(G.key).map(([k,v])=>`<span><span class="s ${k}"></span>${esc(v)}</span>`).join('');
+  document.querySelector('#grid thead').innerHTML=`<tr><th>Poem</th><th></th>${G.cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr>`;
+  document.querySelector('#grid tbody').innerHTML=G.rows.map(r=>`<tr><td class="n">${r.n}</td><td>${esc(r.t)}</td>${r.c.map(v=>`<td class="${v==='none'?'muted':''}">${dot(v)}${esc(v)}</td>`).join('')}</tr>`).join('');
+  document.getElementById('groups').innerHTML=m.groups.map(g=>`<section id="${g.id}" aria-labelledby="h-${g.id}"><h2 id="h-${g.id}">${esc(g.title)}</h2><p class="about">${esc(g.about)}</p><ul class="items">${g.items.map(i=>{
+    const href=i.p||i.url||i.repo,path=i.p||(i.url?i.url.replace('https://',''):'');
+    const more=(i.more||[]).map(x=>`<a href="${esc(x)}">${esc(x.replace('.html','').replace('/index',''))}</a>`).join(' · ');
+    const repo=i.repo&&i.url?` · <a href="${esc(i.repo)}">source</a>`:'';
+    return `<li><a href="${esc(href)}">${esc(i.t)}</a><span class="path">${esc(path)}${repo}</span>${more?`<span class="more">also: ${more}</span>`:''}</li>`}).join('')}</ul></section>`).join('');
+  document.getElementById('next').innerHTML=m.next.map(x=>`<li>${esc(x)}</li>`).join('');
+}).catch(e=>{document.getElementById('note').textContent='Could not load the map ('+e.message+'). Open this page from the repository site or a local server.'});
+</script>
+</html>

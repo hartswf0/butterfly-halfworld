@@ -11,6 +11,8 @@ the modules in this repository — which means the film is not an artefact store
 node harness/serve.mjs        # → http://127.0.0.1:8181/periodic.html
 ```
 
+The WYGWYL work (fourteen poem films, the world of Atlantis, the Genie takes and Atlas scans, and the reading-footage tools in hartswf0/make-photo) is indexed in one place: [`wygwyl/map.html`](wygwyl/map.html), with a poem-by-poem status grid.
+
 That page is the front door: a **periodic table of the world's eighty-one elements**, each one
 rendered live by the module that defines it, and a chat that stages them.
 
