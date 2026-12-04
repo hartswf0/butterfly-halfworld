@@ -1,0 +1,79 @@
+{
+ "updated": "2026-12-04",
+ "note": "Every WYGWYL experiment in one place. Paths are relative to wygwyl/. Heavy reading-footage media lives in hartswf0/make-photo (city/decks, city/mix); this map links to it.",
+ "groups": [
+  {"id":"poems","title":"The fourteen poems","about":"One generated halfworld page per poem, the title variants, and the players that run the whole suite.","items":[
+   {"t":"Front door: fourteen halfworlds","p":"index.html"},
+   {"t":"The whole suite from one clock","p":"suite.html"},
+   {"t":"Radio: fourteen films playing themselves","p":"radio.html"},
+   {"t":"Title variants a–e","p":"00-title-a.html","more":["00-title-b.html","00-title-c.html","00-title-d.html","00-title-e.html","titles.html"]},
+   {"t":"01 Out of Life (and the blend study)","p":"01-out-of-life.html","more":["01b-out-of-life-blend.html","outoflife/index.html"]},
+   {"t":"02 Flashing Lights","p":"02-flashing-lights.html"},
+   {"t":"03 How to Break off an Engagement","p":"03-how-to-break-off-an-engagement.html"},
+   {"t":"04 Nevermore","p":"04-nevermore.html"},
+   {"t":"05 Bloodline","p":"05-bloodlines.html"},
+   {"t":"06 Resurrecting Atlantis","p":"06-resurrecting-atlantis.html"},
+   {"t":"07 DJ Turn Me Up","p":"07-dj-turn-me-up.html"},
+   {"t":"08 Newly Single","p":"08-newly-single.html"},
+   {"t":"09 Yet Heard","p":"09-yet-heard.html"},
+   {"t":"10 Magic Ride","p":"10-magic-ride.html"},
+   {"t":"11 New Day","p":"11-new-day.html"},
+   {"t":"12 Reunion","p":"12-reunion.html"},
+   {"t":"13 How to Win My Heart","p":"13-how-to-win-my-heart.html"},
+   {"t":"14 Hot Minute","p":"14-hot-minute.html"}]},
+  {"id":"sound","title":"Voice and sound instruments","about":"Tools that play, cut and score his voice and the Atlantis soundscape.","items":[
+   {"t":"DJ: a halfworld instrument","p":"dj.html"},{"t":"World Score","p":"worldscore.html"},{"t":"Voice Sampler","p":"sampler.html"},{"t":"Voice Observatory","p":"observatory.html"},
+   {"t":"Song Observatory","p":"song-observatory.html"},{"t":"Sonic Field","p":"sonicfield.html"},{"t":"Voicebath","p":"voicebath.html"},{"t":"Sound Families","p":"families.html"},
+   {"t":"Radio Atlantis","p":"radio-atlantis.html"},{"t":"Radio-Scapes: the water of Atlantis","p":"radio-scapes.html"},{"t":"Sketch Radio","p":"sketch-radio.html"},
+   {"t":"SketchRadio: word, voice, mark, world, score","p":"sketchradio.html"},{"t":"RadioDraw: a collage that is a sound","p":"cool-sketch-radio.html"},{"t":"Clap-Sketch: the little samples","p":"clap-sketch.html"},
+   {"t":"ES+ Seal: Atlantis track workshop","p":"seal-earsketch.html"},{"t":"Fresco Player","p":"fresco.html"},{"t":"The Transmission","p":"transmission.html"},{"t":"The Water Table","p":"watertable.html"},
+   {"t":"Atlantis Sound Pack","p":"pack/index.html"},{"t":"The Cut Book: where the doors are","p":"cut/index.html"}]},
+  {"id":"study","title":"Structure and study","about":"The maps of the suite itself: its spine, codex, genome and pacing.","items":[
+   {"t":"WYGWYL Atlas","p":"atlas.html"},{"t":"Poem Worlds","p":"poemworlds.html"},{"t":"The Codex","p":"codex.html"},{"t":"The Genome","p":"genome.html"},
+   {"t":"The Spine Key","p":"spinekey.html"},{"t":"Reconstitute","p":"reconstitute.html"},{"t":"The Pacing Desk","p":"butterfly-desk.html"},
+   {"t":"Gait bench","p":"zz-gait.html"},{"t":"Over bench","p":"zz-over.html"},{"t":"Experiments: footage entering the dot law (notes)","p":"EXPERIMENTS.md"}]},
+  {"id":"world","title":"The world: Atlantis","about":"The invented city the poems happen in, built from the iconic shots: maps, districts, buildings, eras and walks.","items":[
+   {"t":"The world (hub)","p":"world/index.html"},{"t":"Atlantis: the city the poems built","p":"city/index.html"},{"t":"Gazetteer: eras, institutions, districts","p":"world/gazetteer/index.html"},
+   {"t":"Scene Book: where each poem happens","p":"world/districts/index.html"},{"t":"The Imageable City","p":"world/iconic/index.html"},{"t":"Design Language","p":"world/language/index.html"},
+   {"t":"Mood City: the thirteen hero sets","p":"world/mood/index.html"},{"t":"Hero Buildings","p":"world/heroes/index.html"},{"t":"City Across Time (3D)","p":"world/city3d/index.html"},
+   {"t":"Movie Map (after Aspen, 1978)","p":"world/moviemap/index.html"},{"t":"Elsewhere Map","p":"world/elsewhere/index.html"},{"t":"Stands: multiplane views (Depth Pro, SAM 2.1)","p":"world/stands/index.html"},
+   {"t":"The film as cartoon cels","p":"world/film/index.html"},{"t":"The Foundry","p":"world/foundry/index.html"},{"t":"The Island","p":"world/island/index.html"},
+   {"t":"The Archive","p":"world/archive/index.html"},{"t":"The Survey","p":"world/survey/index.html"}]},
+  {"id":"genie","title":"World-model takes (Genie) and the Atlas scans","about":"Poems staged in a real-time world model, triaged and segmented, and the places rebuilt as LiDAR clouds, meshes and splats.","items":[
+   {"t":"The Tideline (hub)","p":"world/tide/index.html"},{"t":"Reels: every take with its poster and film","p":"world/tide/atlas/ride-cel/site/reels.html"},
+   {"t":"Takes player","p":"world/tide/atlas/ride-cel/site/play-takes.html"},{"t":"Magic Ride: LiDAR, splats and mesh viewer","p":"world/tide/atlas/ride-cel/site/play.html"},
+   {"t":"Arcade walk","p":"world/tide/atlas/ride-cel/site/arcade-walk.html"},{"t":"Screening: every take, playable","p":"world/tide/watch.html"},{"t":"Triage: what each take delivered","p":"world/tide/triage/index.html"},
+   {"t":"Tracked cut-outs (SAM 2.1)","p":"world/tide/seg/index.html"},{"t":"The Exposure Sheet","p":"world/tide/xsheet.html"},{"t":"The Prompt Book","p":"world/tide/prompts.html"},
+   {"t":"Word Water","p":"world/tide/words.html"},{"t":"The Scan","p":"world/tide/scan.html"},{"t":"The game","p":"world/tide/game/index.html"},{"t":"Survey: Genie","p":"world/survey/genie.html"}]},
+  {"id":"reading","title":"The reading footage (in make-photo)","about":"Tools built on the filmed performance: the Frame.io rough cut cut into fourteen poems, aligned word by word, his figure tracked, and the instruments for mixing it with the worlds. Files live in hartswf0/make-photo.","items":[
+   {"t":"Poem Decks: two decks, every poem's reading, sounds, rooms and world reels","url":"https://hartswf0.github.io/make-photo/city/decks/","repo":"https://github.com/hartswf0/make-photo/tree/ccr-34515d0d-yrensv/city/decks"},
+   {"t":"Mix Discs: the field mixer (his voice first, his tracked figure, LiDAR places, scores keyed to his words)","url":"https://hartswf0.github.io/make-photo/city/mix/","repo":"https://github.com/hartswf0/make-photo/tree/ccr-34515d0d-yrensv/city/mix"},
+   {"t":"Scores for poems 11–14 (storyboard frames)","url":"https://hartswf0.github.io/make-photo/city/mix/scores/","repo":"https://github.com/hartswf0/make-photo/tree/ccr-34515d0d-yrensv/city/mix/scores"},
+   {"t":"Films: poem 10 performances (three versions)","repo":"https://github.com/hartswf0/make-photo/tree/ccr-34515d0d-yrensv/city/mix/demo"},
+   {"t":"Design notes for Mix Discs (ten revisions)","repo":"https://github.com/hartswf0/make-photo/blob/ccr-34515d0d-yrensv/city/mix/THEORY.md"},
+   {"t":"Data: transcript, aligned lines, Frame.io comments, cuts, sound credits, reel sync, his tracks","repo":"https://github.com/hartswf0/make-photo/tree/ccr-34515d0d-yrensv/city/decks/data"}]}
+ ],
+ "grid": {
+  "cols": ["Halfworld page","Genie takes","Atlas scans","Cut-outs of takes","Reading: figure tracked","Reading: score"],
+  "key": {"full":"full poem","part":"part of the poem","walk":"a 20 s street walk","none":"not yet"},
+  "rows": [
+   {"n":"01","t":"Out of Life","c":["yes","part: grey, greyfig; foundry and level reels","none","none","52 %","none"]},
+   {"n":"02","t":"Flashing Lights","c":["yes","none","none","none","52 %","none"]},
+   {"n":"03","t":"How to Break off an Engagement","c":["yes","full: two takes, grey; foundry reel","none","none","39 %","none"]},
+   {"n":"04","t":"Nevermore","c":["yes","part: grey; foundry reel","none","none","53 %","none"]},
+   {"n":"05","t":"Bloodline","c":["yes","part: grey; foundry reel","none","none","57 %","none"]},
+   {"n":"06","t":"Resurrecting Atlantis","c":["yes","full: one take, two walks, grey, greyfig; foundry and level reels","none","none","57 %","none"]},
+   {"n":"07","t":"DJ Turn Me Up","c":["yes","walk: Naraka market","none","none","52 %","none"]},
+   {"n":"08","t":"Newly Single","c":["yes","none","none","none","71 %","none"]},
+   {"n":"09","t":"Yet Heard","c":["yes","walk: the arcade","arcade: cloud, mesh, splats, LiDAR shots","street-091","64 %","none"]},
+   {"n":"10","t":"Magic Ride","c":["yes","full: three takes and the ride film","five places: clouds, meshes, splats, 15 LiDAR shots","none","75 %","score and three films"]},
+   {"n":"11","t":"New Day","c":["yes","walk: cenotaph walkway","none","none","39 %","draft score"]},
+   {"n":"12","t":"Reunion","c":["yes","full: one take, nine shots, grey, greyfig; foundry and level reels","none","none","57 %","draft score"]},
+   {"n":"13","t":"How to Win My Heart","c":["yes","none","none","none","50 %","draft score"]},
+   {"n":"14","t":"Hot Minute","c":["yes","none","none","none","55 %","draft score"]}]
+ },
+ "next": [
+  "Genie: poems 02, 08, 13 and 14 have no takes; 07, 09 and 11 have only a 20 s walk. tide.json already stages six or seven scenes for each.",
+  "Sapiens 2 has not been run on the reading. The figure tracks above come from MediaPipe pose, face and person segmentation with an appearance embedding. motion-pipeline/sapiens2/extract_sapiens.py in make-photo is wired for it and needs a GPU or the Mac.",
+  "No depth yet for the reading: a video-depth pass for the room plus Sapiens pointmaps for his body would give a point cloud in the Atlas *.lidar.bin format, so the performance and the scans share one space."]
+}
